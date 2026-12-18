@@ -16,10 +16,6 @@ I build backend systems with **Java and Spring Boot**: REST APIs, database desig
 | Tools | Git, GitHub |
 | Concepts | OOP, Data Structures & Algorithms, System Design |
 
-## Projects
-
-- **Cafe Management System** – Spring Boot backend for billing, online ordering and table booking, with role-based login for admins, staff and customers. *(Repository coming soon.)*
-
 ## Currently
 
 - Studying M.Sc. Computer Engineering at UDE
